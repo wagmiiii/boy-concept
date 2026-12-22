@@ -3,6 +3,7 @@ import BehindTheScenes from "@/components/BehindTheScenes";
 import FilmGrid from "@/components/FilmGrid";
 import Hero from "@/components/Hero";
 import HowWeWork from "@/components/HowWeWork";
+import Loader from "@/components/Loader";
 import Nav from "@/components/Nav";
 import ScrollFX from "@/components/ScrollFX";
 import WorkWall from "@/components/WorkWall";
@@ -13,6 +14,7 @@ const waHref = `https://wa.me/${site.whatsapp.replace(/\D/g, "")}`;
 export default function Home() {
   return (
     <>
+      <Loader />
       <Nav />
       <ScrollFX />
       <main>

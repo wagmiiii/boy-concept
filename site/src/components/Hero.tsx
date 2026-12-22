@@ -54,7 +54,7 @@ export default function Hero() {
             muted
             loop
             playsInline
-            preload="none"
+            preload="auto"
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-bg via-bg/45 to-bg/60" />

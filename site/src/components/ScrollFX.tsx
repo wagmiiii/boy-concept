@@ -50,8 +50,8 @@ export default function ScrollFX() {
 
     // Motion is on. If the visitor asks for reduced motion, nothing runs and all content stays visible.
     mm.add("(prefers-reduced-motion: no-preference)", () => {
-      // Hero: lines rise on load, then the small items fade up.
-      const heroTl = gsap.timeline({ defaults: { ease: "power4.out" }, delay: 0.1 });
+      // Hero: lines rise when the loading screen lifts, then the small items fade up.
+      const heroTl = gsap.timeline({ paused: true, defaults: { ease: "power4.out" } });
       heroTl
         .from("[data-hero-line]", { yPercent: 115, duration: 1.25, stagger: 0.12 })
         .from(
@@ -59,6 +59,10 @@ export default function ScrollFX() {
           { y: 24, opacity: 0, duration: 0.9, stagger: 0.09 },
           "-=0.7",
         );
+      const loadedWin = window as Window & { __bcLoaded?: boolean };
+      const playHero = () => heroTl.play();
+      if (loadedWin.__bcLoaded) playHero();
+      else window.addEventListener("bc:loaded", playHero, { once: true });
 
       // Hero drifts and fades as the next section comes up.
       gsap.to("[data-hero-bg]", {

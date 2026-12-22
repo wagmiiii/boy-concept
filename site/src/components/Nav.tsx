@@ -30,7 +30,7 @@ export default function Nav() {
       }`}
     >
       <nav className="mx-auto flex max-w-[1500px] items-center justify-between px-5 py-4 md:px-10">
-        <a href="#top" className="flex items-center gap-2.5">
+        <a href="#top" data-nav-logo className="flex items-center gap-2.5">
           <span className="relative block h-8 w-8 shrink-0 overflow-hidden rounded-full border border-white/20 bg-white/[0.06]">
             <Image
               src={site.headshot}
