@@ -27,12 +27,20 @@ await send("Page.enable");
 await send("Emulation.setDeviceMetricsOverride", { width: +w, height: +h, deviceScaleFactor: 1, mobile: +w < 500 });
 const t0 = Date.now();
 await send("Page.navigate", { url });
+// wait for the navigation to commit so the loader element exists
+for (let i = 0; i < 150; i++) {
+  const ready = await evalJs(`Boolean(document.getElementById("page-loader")) || document.readyState === "complete"`).catch(() => false);
+  if (ready) break;
+  await sleep(100);
+}
 let sawLoader = false;
+let seenLoaderEl = false;
 let morphShot = false;
 let gone = false;
-for (let i = 0; i < 120; i++) {
+for (let i = 0; i < 140; i++) {
   const info = await evalJs(`JSON.stringify({ exists: Boolean(document.getElementById("page-loader")), loaded: Boolean(window.__bcLoaded), bar: (() => { const f = document.querySelector("#page-loader [style*='width']"); return f ? f.style.width : null; })(), scrollLock: document.documentElement.style.overflow })`);
   const parsed = info ? JSON.parse(info) : { exists: false, loaded: false, bar: null, scrollLock: "" };
+  if (parsed.exists) seenLoaderEl = true;
   if (parsed.exists && !sawLoader && parsed.bar && parsed.bar !== "0%") {
     sawLoader = true;
     console.log("LOADER_UP", JSON.stringify({ ms: Date.now() - t0, bar: parsed.bar, scrollLock: parsed.scrollLock }));
@@ -43,7 +51,7 @@ for (let i = 0; i < 120; i++) {
     await sleep(430);
     await shot(`${prefix}-morph.jpg`);
   }
-  if (!parsed.exists) { gone = true; break; }
+  if (!parsed.exists && (seenLoaderEl || Date.now() - t0 > 5000)) { gone = true; break; }
   await sleep(70);
 }
 const post = await evalJs(`JSON.stringify({
