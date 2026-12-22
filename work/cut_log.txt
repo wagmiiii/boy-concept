@@ -1,0 +1,58 @@
+[16:32:08] hero: 17 shots, 77.0s raw -> encode
+[16:32:11] ERROR: ffmpeg failed for /home/ademola/alpha_movies/site/public/media/hero/reel.mp4:
+[Parsed_xfade_204 @ 0x7a45dca0ff40] The inputs needs to be a constant frame rate; current rate of 1/0 is invalid
+[Parsed_xfade_204 @ 0x7a45dca0ff40] Failed to configure output pad on Parsed_xfade_204
+[fc#0 @ 0x437a94c0] Error reinitializing filters!
+[fc#0 @ 0x437a94c0] Task finished with error code: -22 (Invalid argument)
+[fc#0 @ 0x437a94c0] Terminating thread with return code -22 (Invalid argument)
+[aost#0:1/aac @ 0x438dfec0] Could not open encoder before EOF
+[aost#0:1/aac @ 0x438dfec0] Task finished with error code: -22 (Invalid argument)
+[aost#0:1/aac @ 0x438dfec0] Terminating thread with return code -22 (Invalid argument)
+[vost#0:0/libx264 @ 0x438d4240] Could not open encoder before EOF
+[vost#0:0/libx264 @ 0x438d4240] Task finished with error code: -22 (Invalid argument)
+[vost#0:0/libx264 @ 0x438d4240] Terminating thread with return code -22 (Invalid argument)
+[out#0/mp4 @ 0x44f35600] Nothing was written into output file, because at least one of its streams received no packets.
+[16:33:43] hero: 17 shots, 77.0s raw -> encode
+[16:38:17] hero: 17 shots, 77.0s raw -> encode
+[16:41:15] hero done in 177.0s: {'duration_s': 73.0, 'size_mb': 39.9, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[16:41:15] done: hero
+[16:41:49] ERROR: Unknown format code 'd' for object of type 'str'
+[16:42:55] film 01 01-arff-day-2-reel.mp4: 35.5s -> 35.5s (1920x1080, landscape)
+[16:44:34] film 01 done in 98.5s: {'duration_s': 35.48, 'size_mb': 11.4, 'video': 'h264 1920x1080 24/1', 'audio': 'aac 2ch 48000Hz'}
+[16:44:34] film 03 03-at-love-story.mp4: 38.1s -> 38.1s (1440x1080, landscape)
+[16:45:47] film 03 done in 73.4s: {'duration_s': 38.1, 'size_mb': 12.1, 'video': 'h264 1440x1080 24/1', 'audio': 'aac 2ch 48000Hz'}
+[16:45:47] film 07 07-chuz-on-top.mp4: 53.3s -> 40.0s (1080x1920, vertical)
+[16:47:18] film 07 done in 90.5s: {'duration_s': 40.0, 'size_mb': 13.1, 'video': 'h264 1080x1920 24/1', 'audio': 'aac 2ch 48000Hz'}
+[16:47:18] film 10 10-dmy-france.mp4: 40.1s -> 40.1s (1920x1080, landscape)
+[16:49:28] film 10 done in 130.2s: {'duration_s': 40.09, 'size_mb': 11.0, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[16:49:28] film 16 16-dmy-argentina.mp4: 62.5s -> 40.0s (1920x1080, landscape)
+[16:52:19] film 16 done in 170.6s: {'duration_s': 40.0, 'size_mb': 11.6, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[16:52:19] film 20 20-dmy-sweatshirt-transition.mp4: 36.7s -> 36.7s (1080x1920, vertical)
+[16:53:58] film 20 done in 99.4s: {'duration_s': 36.67, 'size_mb': 12.0, 'video': 'h264 1080x1920 24/1', 'audio': 'aac 2ch 48000Hz'}
+[16:53:58] film 27 27-el-quest-children-s-day.mp4: 148.2s -> 45.0s (1920x1080, landscape)
+[16:56:18] film 27 done in 139.5s: {'duration_s': 45.0, 'size_mb': 15.0, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[16:56:18] film 32 32-kaduna-wedding.mp4: 80.5s -> 40.0s (1920x1080, landscape)
+[16:58:28] film 32 done in 130.4s: {'duration_s': 40.0, 'size_mb': 13.4, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[16:58:28] film 33 33-kalangu-night.mp4: 83.5s -> 40.0s (1920x1080, landscape)
+[17:00:33] film 33 done in 124.5s: {'duration_s': 40.0, 'size_mb': 13.4, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[17:00:33] film 36 36-mr-blue-wedding.mp4: 175.0s -> 45.0s (1920x1080, landscape)
+[17:02:01] film 36 done in 88.1s: {'duration_s': 45.0, 'size_mb': 14.9, 'video': 'h264 1920x1080 24/1', 'audio': 'aac 2ch 48000Hz'}
+[17:02:01] film 39 39-nne-living.mp4: 136.5s -> 45.0s (1920x1080, landscape)
+[17:03:52] film 39 done in 110.4s: {'duration_s': 45.0, 'size_mb': 15.0, 'video': 'h264 1920x1080 24000/1001', 'audio': 'aac 2ch 48000Hz'}
+[17:03:52] film 42 42-shafy.mp4: 49.1s -> 35.0s (1080x1920, vertical)
+[17:06:11] film 42 done in 139.5s: {'duration_s': 35.0, 'size_mb': 11.6, 'video': 'h264 1080x1920 24/1', 'audio': 'aac 2ch 48000Hz'}
+[17:06:11] film 45 45-the-hadassah.mp4: 86.8s -> 40.0s (1080x1920, vertical)
+[17:07:33] film 45 done in 81.7s: {'duration_s': 40.0, 'size_mb': 13.2, 'video': 'h264 1080x1920 24/1', 'audio': 'aac 2ch 48000Hz'}
+[17:07:33] film 46 46-airtel.mp4: 141.9s -> 40.0s (1920x1080, landscape)
+[17:09:09] film 46 done in 96.4s: {'duration_s': 40.0, 'size_mb': 13.3, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[17:09:09] film 49 49-carlos-medics.mp4: 31.1s -> 31.1s (1920x1080, landscape)
+[17:10:12] film 49 done in 62.9s: {'duration_s': 31.12, 'size_mb': 9.9, 'video': 'h264 1920x1080 24/1', 'audio': 'aac 2ch 48000Hz'}
+[17:10:12] film 52 52-cool-jallabiya-zoo.mp4: 34.4s -> 34.0s (1080x1920, vertical)
+[17:12:01] film 52 done in 108.7s: {'duration_s': 34.0, 'size_mb': 10.8, 'video': 'h264 1080x1920 30/1', 'audio': 'aac 2ch 48000Hz'}
+[17:12:01] film 61 61-arewa-film-festival-day-1-highlight.mp4: 203.9s -> 45.0s (1920x1080, landscape)
+[17:13:38] film 61 done in 96.7s: {'duration_s': 45.0, 'size_mb': 15.0, 'video': 'h264 1920x1080 24/1', 'audio': 'aac 2ch 48000Hz'}
+[17:13:38] film 66 66-light-nation-highlight.mp4: 145.7s -> 45.0s (1920x1080, landscape)
+[17:16:04] film 66 done in 145.5s: {'duration_s': 45.0, 'size_mb': 14.6, 'video': 'h264 1920x1080 30/1', 'audio': 'aac 2ch 48000Hz'}
+[17:16:04] film 70 70-wema-bank-commissioning.mp4: 252.5s -> 45.0s (1920x1080, landscape)
+[17:17:34] film 70 done in 90.7s: {'duration_s': 45.0, 'size_mb': 15.0, 'video': 'h264 1920x1080 24/1', 'audio': 'aac 2ch 48000Hz'}
+[17:17:34] done: films

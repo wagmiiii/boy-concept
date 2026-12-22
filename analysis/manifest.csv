@@ -1,0 +1,72 @@
+id,title,category,role,year,tier,orientation,full_file,loop_file,poster_file,duration,source_file,source_start,source_end,faces,notes
+hero,Hero reel,hero-reel,TBD,2026,1,landscape,/media/hero/reel.mp4,,/media/hero/poster.jpg,73.0,17 clips (see work/plan.md),0,TBD,TBD,17 shots; source sound kept
+01,ARFF Day 2 Reel,cultural-festival,TBD,2026,2,landscape,/media/films/01-arff-day-2-reel.mp4,,/media/films/01-arff-day-2-reel.jpg,35.48,ARFF Day 2 Reel .mp4,0,35.48,TBD,On-screen ARFF logo
+02,AT Love Story 2,wedding,TBD,2026,3,landscape,,,,28.0,AT love story 2.mp4,,,TBD,Stored sideways; superseded by corrected version
+03,AT Love Story,wedding,TBD,2026,2,landscape,/media/films/03-at-love-story.mp4,,/media/films/03-at-love-story.jpg,38.1,AT love story corected .mp4,0,38.1,TBD,
+04,Arewa Filmfest Appreciation,cultural-festival,TBD,2026,3,vertical,,,,54.7,Arewa Filmfest Appreciation.mp4,,,TBD,Vertical talking head
+05,Bristol 10th Anniversary,documentary-event,TBD,2026,3,landscape,,,,159.8,BRISTOL 10TH Anniversary.mp4,,,TBD,
+06,COderina Day 1,documentary-event,TBD,2026,3,landscape,,,,126.1,COderina Day 1.mp4,,,TBD,Conference; Dow / AGE booths visible
+07,Chuz on Top,music,TBD,2026,2,vertical,/media/films/07-chuz-on-top.mp4,,/media/films/07-chuz-on-top.jpg,40.0,Chuz on top 2nd reel .mp4,0,40.0,TBD,Vertical artist reel
+08,Day 2 Highlight,documentary-event,TBD,2026,3,landscape,,,,152.4,DAy 2 highlight .mp4,,,TBD,School award day (seen on screen)
+09,Kano From Above,documentary-event,TBD,2025,1,landscape,,,,36.7,DJI_0412.mp4,,,TBD,Aerial city + Kano gate
+10,DMY France,brand-commercial,TBD,2026,2,landscape,/media/films/10-dmy-france.mp4,,/media/films/10-dmy-france.jpg,40.09,DMY FRANCE .mp4,0,40.09,TBD,Also hero source
+11,DMY Handshake,brand-commercial,TBD,2025,3,vertical,,,,28.2,DMY HAnd SHake .mp4,,,TBD,Vertical
+12,DMY Launch Date,brand-commercial,TBD,2025,3,landscape,,,,81.4,DMY LAUNCH DATE.mp4,,,TBD,Save the date film
+13,DMY Luxe GDWN,portrait-fashion,TBD,2026,3,vertical,,,,13.8,DMy Luxe GDWN .mp4,,,TBD,Vertical
+14,DMY Sweatshirt 1,portrait-fashion,TBD,2026,3,vertical,,,,13.4,DMy Sweatshirt  1.mp4,,,TBD,Vertical
+15,DMY Sweatshirt Group,portrait-fashion,TBD,2026,3,vertical,,,,25.2,DMy sweatshirt group .mp4,,,TBD,Vertical
+16,DMY Argentina,brand-commercial,TBD,2026,2,landscape,/media/films/16-dmy-argentina.mp4,,/media/films/16-dmy-argentina.jpg,40.0,Dmy Argetina video .mp4,0,40.0,TBD,Also hero source
+17,DMY Rotate GDWN,portrait-fashion,TBD,2026,3,vertical,,,,10.5,Dmy Rotate GDWN .mp4,,,TBD,Vertical
+18,DMY Sweatshirt: E Drips,portrait-fashion,TBD,2026,3,vertical,,,,12.4,Dmy Sweat Shirt (E Drips) 1.mp4,,,TBD,Vertical; title spelling kept from file
+19,DMY Sweatshirt: Nana,portrait-fashion,TBD,2026,3,vertical,,,,19.4,Dmy Sweatshirt ( Nana ) .mp4,,,TBD,Vertical
+20,DMY Sweatshirt: Transition,portrait-fashion,TBD,2026,2,vertical,/media/films/20-dmy-sweatshirt-transition.mp4,,/media/films/20-dmy-sweatshirt-transition.jpg,36.67,Dmy Sweatshirt ( Transition).mp4,0,36.67,TBD,Vertical
+21,DMY Sweatshirt: Adeleke,portrait-fashion,TBD,2026,3,vertical,,,,41.2,Dmy Sweatshirt (Adeleke ).mp4,,,TBD,Vertical
+22,DMY Sweatshirt: Adeleke 2,portrait-fashion,TBD,2026,3,vertical,,,,28.5,Dmy Sweatshirt (Adeleke )2.mp4,,,TBD,Vertical
+23,DMY Weekly Routine,portrait-fashion,TBD,2026,3,vertical,,,,11.5,Dmy Weekly Routine .mp4,,,TBD,Vertical
+24,DMY Sweatshirt: Hauwa,portrait-fashion,TBD,2026,3,vertical,,,,15.5,Dmy sweatshirt ( hauwa )1.mp4,,,TBD,Vertical
+25,DMY Sweatshirt: Saxy,portrait-fashion,TBD,2026,3,vertical,,,,17.7,Dmy sweatshirt ( saxy ).mp4,,,TBD,Vertical
+26,DMY Tanktop,portrait-fashion,TBD,2026,3,vertical,,,,23.7,Dmy tanktop .mp4,,,TBD,Vertical
+27,EL Quest Children's Day,documentary-event,TBD,2026,2,landscape,/media/films/27-el-quest-children-s-day.mp4,,/media/films/27-el-quest-children-s-day.jpg,45.0,EL quest children day adjusted .mp4,0,45.0,TBD,Black-and-white film
+28,Favor Proposal,wedding,TBD,2026,3,vertical,,,,188.1,Favor Proposal video.mp4,,,TBD,Vertical 4K
+29,Gifting,portrait-fashion,TBD,2026,3,vertical,,,,35.8,Gifting .mp4,,,TBD,Vertical
+30,Relationships Today,documentary-event,TBD,2026,3,landscape,,,,21.8,IMG_2562.mp4,,,TBD,Podcast clip; letterboxed
+31,KAM Airport Welcome,wedding,TBD,2025,3,vertical,,,,257.1,KAM Airport welcome-.mp4,,,TBD,Vertical
+32,Kaduna Wedding,wedding,TBD,2026,2,landscape,/media/films/32-kaduna-wedding.mp4,,/media/films/32-kaduna-wedding.jpg,40.0,Kaduna Wedding .mp4,0,40.0,TBD,Also hero source
+33,Kalangu Night,cultural-festival,TBD,2026,2,landscape,/media/films/33-kalangu-night.mp4,,/media/films/33-kalangu-night.jpg,40.0,Kalangu night .mp4,0,40.0,TBD,On-screen ARFF logo
+34,MO,other,TBD,2026,3,landscape,,,,33.1,MO .mp4,,,TBD,Green screen; 4:3
+35,Mc Anthony Tex X,other,TBD,2026,3,vertical,,,,219.2,Mc Anthony Tex X .mp4,,,TBD,Vertical theatre piece
+36,Mr Blue Wedding,wedding,TBD,2026,2,landscape,/media/films/36-mr-blue-wedding.mp4,,/media/films/36-mr-blue-wedding.jpg,45.0,Mr Blue Wedding highlight .mp4,0,45.0,TBD,Also hero source
+37,Wema Bank (New),documentary-event,TBD,2026,3,landscape,,,,279.2,New wema bank .mp4,,,TBD,On-screen Wema Bank branding
+38,Nike Talking Head,brand-commercial,TBD,2026,3,landscape,,,,139.4,Nike talking head video-.mp4,,,TBD,Talking head interview
+39,Nne Living,documentary-event,TBD,2026,2,landscape,/media/films/39-nne-living.mp4,,/media/films/39-nne-living.jpg,45.0,Nne Living .mp4,0,45.0,TBD,Also hero source
+40,Rooted and Built,documentary-event,TBD,2026,3,vertical,,,,44.5,Rooted and built .mp4,,,TBD,Vertical
+41,Second Guest Trailer,documentary-event,TBD,2026,3,landscape,,,,38.4,SECONG GUEST TRAILER -.mp4,,,TBD,Podcast trailer; letterboxed
+42,Shafy,portrait-fashion,TBD,2026,2,vertical,/media/films/42-shafy.mp4,,/media/films/42-shafy.jpg,35.0,SHafy Video 1 adjust.mp4,0,35.0,TBD,Vertical 4K
+43,Sequence 01,documentary-event,TBD,2025,3,landscape,,,,171.8,Sequence 01.mp4,,,TBD,Large gathering
+44,Shafy Job 3,portrait-fashion,TBD,2026,3,vertical,,,,34.4,Shafy Job 3.mp4,,,TBD,Vertical 4K
+45,The Hadassah,portrait-fashion,TBD,2026,2,vertical,/media/films/45-the-hadassah.mp4,,/media/films/45-the-hadassah.jpg,40.0,The Hadassah .mp4,0,40.0,TBD,Vertical
+46,Airtel,brand-commercial,TBD,2025,2,landscape,/media/films/46-airtel.mp4,,/media/films/46-airtel.jpg,40.0,airte main jb.mp4,0,40.0,TBD,On-screen Airtel branding
+47,MBK,brand-commercial,TBD,2025,3,landscape,,,,42.7,another mbk.mp4,,,TBD,Football pitch film
+48,Arewa Film Fest Day 2 Highlight,cultural-festival,TBD,2026,3,vertical,,,,219.2,arewa film fest day 2 highlight -.mp4,,,TBD,Vertical file stored sideways
+49,Carlos Medics,brand-commercial,TBD,2025,2,landscape,/media/films/49-carlos-medics.mp4,,/media/films/49-carlos-medics.jpg,31.12,carlos medics .mp4,0,31.12,TBD,On-screen Carlos branding
+50,Cool Jallabiya,portrait-fashion,TBD,2026,3,vertical,,,,38.1,cool jallabiya .mp4,,,TBD,Vertical; on-screen logo
+51,Cool Jallabiya 1,portrait-fashion,TBD,2026,3,vertical,,,,45.0,cool jallabiya 1.mp4,,,TBD,Vertical; on-screen logo
+52,Cool Jallabiya: Zoo,portrait-fashion,TBD,2026,2,vertical,/media/films/52-cool-jallabiya-zoo.mp4,,/media/films/52-cool-jallabiya-zoo.jpg,34.0,cool jallabiya zoo 1.mp4,0,34.0,TBD,Vertical; on-screen logo
+53,DMY Model Shoot,portrait-fashion,TBD,2025,3,vertical,,,,37.3,dmy model shoot .mp4,,,TBD,Vertical
+54,DMY Runway,portrait-fashion,TBD,2025,3,vertical,,,,41.0,dmy runway video .mp4,,,TBD,Vertical
+55,DMY Sweatshirt,portrait-fashion,TBD,2026,3,vertical,,,,22.9,dmy sweat shirt .mp4,,,TBD,Vertical
+56,DMY Sweatshirt 1 (Alt),portrait-fashion,TBD,2026,3,vertical,,,,29.5,dmy sweat shirt 1.mp4,,,TBD,Vertical
+57,DMY Sweatshirt 2,portrait-fashion,TBD,2026,3,vertical,,,,37.6,dmy sweeatshirt 2.mp4,,,TBD,Vertical
+58,DMY Tank Top,portrait-fashion,TBD,2026,3,vertical,,,,24.3,dmy tank top.mp4,,,TBD,Vertical
+59,DMY Throw Cloth,portrait-fashion,TBD,2026,3,vertical,,,,18.0,dmy throw cloth.mp4,,,TBD,Vertical
+60,Drone Boy,documentary-event,TBD,2025,3,landscape,,,,33.6,drone boy .mp4,,,TBD,
+61,Arewa Film Festival: Day 1 Highlight,cultural-festival,TBD,2026,2,landscape,/media/films/61-arewa-film-festival-day-1-highlight.mp4,,/media/films/61-arewa-film-festival-day-1-highlight.jpg,45.0,filmfest dAY 1 HIGHLIGHT.mp4,0,45.0,TBD,On-screen ARFF logo; also hero source
+62,Flying Guy,documentary-event,TBD,2024,3,landscape,,,,57.5,flying guy.mp4,,,TBD,Aerial; 2688x1512
+63,GYB Drone Boy,documentary-event,TBD,2025,3,landscape,,,,8.8,gyb drone boy .mp4,,,TBD,Aerial; 8.8s
+64,Interview,wedding,TBD,2026,3,vertical,,,,95.5,interview .mp4,,,TBD,Vertical couple interview
+65,Kano Apostolic Meeting,documentary-event,TBD,2025,3,landscape,,,,176.6,kano apostolic meeting corrected.mp4,,,TBD,
+66,Light Nation Highlight,documentary-event,TBD,2025,2,landscape,/media/films/66-light-nation-highlight.mp4,,/media/films/66-light-nation-highlight.jpg,45.0,light nation highlight .mp4,0,45.0,TBD,Also hero source
+67,Lonerzone,music,TBD,2026,3,vertical,,,,103.7,lonerzone .mp4,,,TBD,Vertical night piece
+68,Ope Highlight,documentary-event,TBD,2026,3,landscape,,,,64.2,ope highlight.mp4,,,TBD,
+69,2025 Recap,documentary-event,TBD,2025,3,landscape,,,,58.9,recap-.mp4,,,TBD,On-screen '2025 comes to an end'
+70,Wema Bank Commissioning,documentary-event,TBD,2026,2,landscape,/media/films/70-wema-bank-commissioning.mp4,,/media/films/70-wema-bank-commissioning.jpg,45.0,wema bank commissioning.mp4,0,45.0,TBD,On-screen Wema Bank branding; also hero source

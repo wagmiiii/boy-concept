@@ -1,0 +1,25 @@
+# Raw source footage and originals. These stay local and are never committed.
+raw_footage/
+bts.heic
+bts_2.mov
+boy_concept_headshot.png
+
+# Working scratch files (large previews, probes, logs)
+work/shots/
+work/hero_frames/
+work/sheets/
+work/thumbs/
+work/bts/
+work/inventory/
+work/*.log
+
+# Agent skills and local tooling
+.agents/
+skills-lock.json
+
+# Dependencies and build output
+node_modules/
+.next/
+.vercel/
+*.tsbuildinfo
+.DS_Store
