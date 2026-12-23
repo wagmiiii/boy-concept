@@ -26,7 +26,7 @@ await ev(`document.querySelector('#top button')?.click()`);
 await sleep(600);
 console.log("hero after toggle:", JSON.stringify(await ev(`(() => { const v = document.querySelector('#top video'); return { muted: v.muted, t: +v.currentTime.toFixed(2), paused: v.paused }; })()`)));
 // open film 01
-await ev(`(() => { const b = [...document.querySelectorAll('#films button')].find(x => x.textContent.includes('ARFF Day 2 Reel')); b?.scrollIntoView(); b?.click(); })()`);
+await ev(`(() => { const b = [...document.querySelectorAll('#films button')].find(x => x.textContent.includes('AT Love Story')); b?.scrollIntoView(); b?.click(); })()`);
 await sleep(3500);
 console.log("film:", JSON.stringify(await ev(`(() => { const v = document.querySelector('[role=dialog] video'); return v ? { src: v.currentSrc.split('/').pop(), ready: v.readyState, t: +v.currentTime.toFixed(2), paused: v.paused, muted: v.muted, w: v.videoWidth, h: v.videoHeight, dur: +(v.duration||0).toFixed(2), err: v.error && v.error.message } : null; })()`)));
 const shot = await send("Page.captureScreenshot", { format: "png" });

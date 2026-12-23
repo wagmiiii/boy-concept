@@ -31,20 +31,14 @@ export default function HowWeWork() {
   return (
     <section id="process" className="relative border-t border-line py-20 md:py-28">
       <div className="mx-auto max-w-[1500px] px-5 md:px-10">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-          <div>
-            <p data-split="soft" className="eyebrow">
-              04 — How we&apos;ll work together
-            </p>
-            <h2 data-split className="display mt-3 max-w-2xl text-4xl md:text-6xl">
-              Five steps from idea to{" "}
-              <span className="serif-accent font-normal text-accent">final cut</span>
-            </h2>
-          </div>
-          <p data-split="soft" className="max-w-sm text-sm leading-relaxed text-muted">
-            A simple path. You always know what happens next, what I need from you, and when the
-            work lands.
+        <div>
+          <p data-split="soft" className="eyebrow">
+            04 — How we&apos;ll work together
           </p>
+          <h2 data-split className="display mt-3 max-w-2xl text-4xl md:text-6xl">
+            Five steps from idea to{" "}
+            <span className="serif-accent font-normal text-accent">final cut</span>
+          </h2>
         </div>
       </div>
 
@@ -104,9 +98,6 @@ export default function HowWeWork() {
         ))}
       </div>
 
-      <div className="mx-auto mt-2 max-w-[1500px] px-5 md:hidden">
-        <p className="text-[10px] uppercase tracking-[0.2em] text-muted">Swipe to see all steps →</p>
-      </div>
     </section>
   );
 }

@@ -1,0 +1,499 @@
+{
+ "note": "New client showreel folder (showreel/) analysed 2026-12-23. Replaces the old films. Year = file date year unless the resume gives the year.",
+ "films": [
+  {
+   "id": "01",
+   "file": "AT Love Story.mov",
+   "title": "AT Love Story",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TBD",
+   "year": "2026",
+   "category": "wedding",
+   "orientation": "landscape",
+   "source_duration_s": 38.08,
+   "cut_seconds": 38.08,
+   "poster_t": 0.28
+  },
+  {
+   "id": "02",
+   "file": "filmfest dAY 1 HIGHLIGHT.mp4",
+   "title": "Arewa Film Festival: Day 1",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Arewa Film Festival",
+   "year": "2026",
+   "category": "cultural-festival",
+   "orientation": "landscape",
+   "source_duration_s": 203.92,
+   "cut_seconds": 45,
+   "poster_t": 0.26
+  },
+  {
+   "id": "03",
+   "file": "kano.mp4",
+   "title": "Kano After Dark",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TBD",
+   "year": "2026",
+   "category": "cultural-festival",
+   "orientation": "vertical",
+   "source_duration_s": 29.7,
+   "cut_seconds": 29.7,
+   "poster_t": 0.25
+  },
+  {
+   "id": "04",
+   "file": "hmf adjusted .mp4",
+   "title": "HFM Annual Programme",
+   "role": "Creative Director, DOP & Editor",
+   "client": "HFM Trading Company",
+   "year": "2025",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 72.38,
+   "cut_seconds": 45,
+   "poster_t": 0.28
+  },
+  {
+   "id": "05",
+   "file": "wema bank commissioning.mp4",
+   "title": "Wema Bank Commissioning",
+   "role": "DOP & Editor",
+   "client": "Wema Bank",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 252.5,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "06",
+   "file": "Matrix scent Ads.mp4",
+   "title": "Matrix Scent Ad",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Matrix",
+   "year": "2026",
+   "category": "brand-commercial",
+   "orientation": "landscape",
+   "source_duration_s": 172.67,
+   "cut_seconds": 45,
+   "poster_t": 0.28
+  },
+  {
+   "id": "07",
+   "file": "Nike talking head video-.mp4",
+   "title": "Nike: Talking Head",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Nike",
+   "year": "2026",
+   "category": "brand-commercial",
+   "orientation": "landscape",
+   "source_duration_s": 139.38,
+   "cut_seconds": 45,
+   "poster_t": 0.26
+  },
+  {
+   "id": "08",
+   "file": "New Jamie pajel -enhanced-v2.mp4",
+   "title": "Jamie Paje",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TBD",
+   "year": "2026",
+   "category": "brand-commercial",
+   "orientation": "landscape",
+   "source_duration_s": 201.71,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "09",
+   "file": "Nimeche Arrival .mp4",
+   "title": "Nimeche Arrival",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Nimeche",
+   "year": "2026",
+   "category": "brand-commercial",
+   "orientation": "landscape",
+   "source_duration_s": 49.21,
+   "cut_seconds": 45,
+   "poster_t": 0.42
+  },
+  {
+   "id": "10",
+   "file": "Dmy Sweatshirt ( Nana ) .mp4",
+   "title": "DMY Sweatshirt: Nana",
+   "role": "Creative Director, DOP & Editor",
+   "client": "DMY Luxe",
+   "year": "2026",
+   "category": "portrait-fashion",
+   "orientation": "vertical",
+   "source_duration_s": 19.36,
+   "cut_seconds": 19.36,
+   "poster_t": 0.04
+  },
+  {
+   "id": "11",
+   "file": "Dmy Sweatshirt ( Transition).mp4",
+   "title": "DMY Sweatshirt: Transition",
+   "role": "Creative Director, DOP & Editor",
+   "client": "DMY Luxe",
+   "year": "2026",
+   "category": "portrait-fashion",
+   "orientation": "vertical",
+   "source_duration_s": 36.67,
+   "cut_seconds": 36.67,
+   "poster_t": 0.33
+  },
+  {
+   "id": "12",
+   "file": "Dmy Sweatshirt (Adeleke )2.mp4",
+   "title": "DMY Sweatshirt: Adeleke",
+   "role": "Creative Director, DOP & Editor",
+   "client": "DMY Luxe",
+   "year": "2026",
+   "category": "portrait-fashion",
+   "orientation": "vertical",
+   "source_duration_s": 28.5,
+   "cut_seconds": 28.5,
+   "poster_t": 0.42
+  },
+  {
+   "id": "13",
+   "file": "Shafy Job 3.mp4",
+   "title": "Shafy Job 3",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Shafy",
+   "year": "2026",
+   "category": "portrait-fashion",
+   "orientation": "vertical",
+   "source_duration_s": 34.42,
+   "cut_seconds": 34.42,
+   "poster_t": 0.42
+  },
+  {
+   "id": "14",
+   "file": "cool jallabiya 1.mp4",
+   "title": "Cool Jallabiya 1",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Cool Jallabiya",
+   "year": "2026",
+   "category": "portrait-fashion",
+   "orientation": "vertical",
+   "source_duration_s": 45.0,
+   "cut_seconds": 45.0,
+   "poster_t": 0.42
+  },
+  {
+   "id": "15",
+   "file": "cool jallabiya zoo.mp4",
+   "title": "Cool Jallabiya: Zoo",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Cool Jallabiya",
+   "year": "2026",
+   "category": "portrait-fashion",
+   "orientation": "vertical",
+   "source_duration_s": 59.32,
+   "cut_seconds": 45,
+   "poster_t": 0.2
+  },
+  {
+   "id": "16",
+   "file": "COderina Day 1.mp4",
+   "title": "Coderina Day 1",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Coderina EdTech",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 126.08,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "17",
+   "file": "Coderina Day 2 .mp4",
+   "title": "Coderina Day 2",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Coderina EdTech",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 175.68,
+   "cut_seconds": 45,
+   "poster_t": 0.06
+  },
+  {
+   "id": "18",
+   "file": "Couch Day 1.mp4",
+   "title": "Coderina Couch: Day 1",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Coderina Couch",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 133.88,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "19",
+   "file": "Couch day 2 .mp4",
+   "title": "Coderina Couch: Day 2",
+   "role": "Creative Director, DOP & Editor",
+   "client": "Coderina Couch",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 264.71,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "20",
+   "file": "community the bucket list.mp4",
+   "title": "Community: The Bucket List",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TBD",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 225.66,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "21",
+   "file": "thesocompany__fbbdea59_1.mp4",
+   "title": "IPI Youth Leadership Summit",
+   "role": "Creative Director, DOP & Editor",
+   "client": "IPI",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 142.38,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "22",
+   "file": "Mc Anthony Ted X .mp4",
+   "title": "Mc Anthony: TEDx Talk",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TEDx",
+   "year": "2026",
+   "category": "talks",
+   "orientation": "vertical",
+   "source_duration_s": 219.17,
+   "cut_seconds": 45,
+   "poster_t": 0.25
+  },
+  {
+   "id": "23",
+   "file": "Relationship First Guest.mp4",
+   "title": "Relationships: First Guest",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TBD",
+   "year": "2026",
+   "category": "talks",
+   "orientation": "landscape",
+   "source_duration_s": 21.75,
+   "cut_seconds": 21.75,
+   "poster_t": 0.25
+  },
+  {
+   "id": "24",
+   "file": "SECONG GUEST TRAILER -.mp4",
+   "title": "Relationships: Second Guest Trailer",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TBD",
+   "year": "2026",
+   "category": "talks",
+   "orientation": "landscape",
+   "source_duration_s": 38.38,
+   "cut_seconds": 38.38,
+   "poster_t": 0.25
+  },
+  {
+   "id": "25",
+   "file": "ADUSTECH 5TH CONVOCATION.mp4",
+   "title": "ADUSTECH 5th Convocation",
+   "role": "Creative Director, DOP & Editor",
+   "client": "ADUSTECH",
+   "year": "2025",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 185.88,
+   "cut_seconds": 45,
+   "poster_t": 0.75
+  },
+  {
+   "id": "26",
+   "file": "SAKI CLOTH .mp4",
+   "title": "Stories of Rebirth: Saki Cloth",
+   "role": "Creative Director, DOP & Editor",
+   "client": "TBD",
+   "year": "2026",
+   "category": "documentary-event",
+   "orientation": "landscape",
+   "source_duration_s": 134.16,
+   "cut_seconds": 45,
+   "poster_t": 0.42
+  }
+ ],
+ "hero": [
+  {
+   "file": "DJI_0412.mp4",
+   "start_s": 1.4,
+   "length_s": 4.0,
+   "aspect": "169",
+   "root": "raw"
+  },
+  {
+   "file": "flying guy.mp4",
+   "start_s": 10.0,
+   "length_s": 2.9,
+   "aspect": "169",
+   "root": "raw"
+  },
+  {
+   "file": "flying guy.mp4",
+   "start_s": 18.0,
+   "length_s": 5.2,
+   "aspect": "169",
+   "root": "raw"
+  },
+  {
+   "file": "flying guy.mp4",
+   "start_s": 26.2,
+   "length_s": 3.0,
+   "aspect": "169",
+   "root": "raw"
+  },
+  {
+   "file": "flying guy.mp4",
+   "start_s": 32.4,
+   "length_s": 3.9,
+   "aspect": "169",
+   "root": "raw"
+  },
+  {
+   "file": "gyb drone boy .mp4",
+   "start_s": 0.2,
+   "length_s": 5.0,
+   "aspect": "169",
+   "root": "raw"
+  },
+  {
+   "file": "flying guy.mp4",
+   "start_s": 38.0,
+   "length_s": 4.6,
+   "aspect": "169",
+   "root": "raw"
+  },
+  {
+   "file": "flying guy.mp4",
+   "start_s": 44.0,
+   "length_s": 5.6,
+   "aspect": "169",
+   "root": "raw"
+  }
+ ],
+ "hero_poster_t": 2.8,
+ "bts": [
+  {
+   "slug": "camera-rig",
+   "file": "bts_vid_1.mov",
+   "tag": "Handheld",
+   "caption": "The camera operator follows guests at an indoor event, lit by a softbox and warm bulbs.",
+   "poster_t": 0.4
+  },
+  {
+   "slug": "park-rehearsal",
+   "file": "bts_2.mov",
+   "tag": "Rehearsal",
+   "caption": "Walking the path with the couple while the camera follows.",
+   "poster_t": 0.4
+  },
+  {
+   "slug": "couple-shoot",
+   "file": "bts_vid_2.mov",
+   "tag": "Couple shoot",
+   "caption": "Behind the lens on an outdoor couple shoot. The crew follows the pair along the path.",
+   "poster_t": 0.4
+  },
+  {
+   "slug": "henna-night",
+   "file": "bts_vid_3.mp4",
+   "tag": "Henna night",
+   "caption": "Guests dance and pose at a henna party while the camera moves through the room.",
+   "poster_t": 0.5
+  },
+  {
+   "slug": "wide-setup",
+   "file": "bts_vid_4.mov",
+   "tag": "Wide setup",
+   "caption": "A wide setup in a courtyard. The crew frames a seated subject against a wall.",
+   "poster_t": 0.4
+  },
+  {
+   "slug": "event-crew",
+   "file": "bts_vid_5.mov",
+   "tag": "On location",
+   "caption": "The camera lines up guests in matching outfits as they pose with gift bags at an outdoor event.",
+   "poster_t": 0.4
+  },
+  {
+   "slug": "studio-prep",
+   "file": "bts_vid_6.mov",
+   "tag": "Studio prep",
+   "caption": "Studio prep: a guest poses in an archway while the crew checks the room.",
+   "poster_t": 0.4
+  }
+ ],
+ "wall": [
+  {
+   "id": "02",
+   "src": "showreel/filmfest dAY 1 HIGHLIGHT.mp4",
+   "t": 50.0,
+   "still": "wall-02.jpg"
+  },
+  {
+   "id": "06",
+   "src": "showreel/Matrix scent Ads.mp4",
+   "t": 41.5,
+   "still": "wall-06.jpg"
+  },
+  {
+   "id": "01",
+   "src": "showreel/AT Love Story.mov",
+   "t": 10.6,
+   "still": "wall-01.jpg",
+   "crop_y": 90
+  },
+  {
+   "id": "26",
+   "src": "showreel/SAKI CLOTH .mp4",
+   "t": 18.9,
+   "still": "wall-26.jpg"
+  },
+  {
+   "id": "08",
+   "src": "showreel/New Jamie pajel -enhanced-v2.mp4",
+   "t": 11.0,
+   "still": "wall-08.jpg"
+  },
+  {
+   "id": "25",
+   "src": "showreel/ADUSTECH 5TH CONVOCATION.mp4",
+   "t": 33.75,
+   "still": "wall-25.jpg"
+  },
+  {
+   "id": "09",
+   "src": "showreel/Nimeche Arrival .mp4",
+   "t": 19.0,
+   "still": "wall-09.jpg",
+   "crop_y": 90
+  }
+ ]
+}

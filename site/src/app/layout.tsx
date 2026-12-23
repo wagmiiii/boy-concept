@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Boy Concept — Cinematographer & Director",
+  title: "Boy Concept — Creative Director, DOP & Editor",
   description:
-    "Selected work by Boy Concept (Emmanuel Feranmi Odeyale), cinematographer and director in Kano, Nigeria. Creative director of Alpha Movies Ltd.",
+    "Selected work by Boy Concept (Emmanuel Feranmi Odeyale), creative director, director of photography and editor in Nigeria. Creative director of Alpha Movies Ltd.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -1,0 +1,68 @@
+[09:53:14] film 01 01-at-love-story.mp4: 38.1s -> 38.1s (1920x1080)
+[09:54:12] film 01 done in 57.9s
+[09:54:12] film 02 02-arewa-film-festival-day-1.mp4: 203.9s -> 45.0s (1920x1080)
+[09:55:40] film 02 done in 86.6s
+[09:55:40] film 03 03-kano-after-dark.mp4: 29.7s -> 29.7s (1080x1920)
+[09:56:35] film 03 done in 55.5s
+[09:56:35] film 04 04-hfm-annual-programme.mp4: 72.4s -> 45.0s (1920x1080)
+[09:58:14] film 04 done in 98.0s
+[09:58:14] film 05 05-wema-bank-commissioning.mp4: 252.5s -> 45.0s (1920x1080)
+[10:00:35] film 05 done in 140.4s
+[10:00:35] film 06 06-matrix-scent-ad.mp4: 172.7s -> 45.0s (1920x1080)
+[10:02:25] film 06 done in 109.7s
+[10:02:25] film 07 07-nike-talking-head.mp4: 139.4s -> 45.0s (1920x1080)
+[10:03:57] film 07 done in 91.8s
+[10:03:57] film 08 08-jamie-paje.mp4: 201.7s -> 45.0s (1920x1080)
+[10:05:35] film 08 done in 97.3s
+[10:05:35] film 09 09-nimeche-arrival.mp4: 49.2s -> 45.0s (1920x1080)
+[10:06:57] film 09 done in 81.4s
+[10:06:57] film 10 10-dmy-sweatshirt-nana.mp4: 19.4s -> 19.4s (1080x1920)
+[10:07:28] film 10 done in 31.1s
+[10:07:28] film 11 11-dmy-sweatshirt-transition.mp4: 36.7s -> 36.7s (1080x1920)
+[10:08:20] film 11 done in 52.0s
+[10:08:20] film 12 12-dmy-sweatshirt-adeleke.mp4: 28.5s -> 28.5s (1080x1920)
+[10:09:09] film 12 done in 47.9s
+[10:09:09] film 13 13-shafy-job-3.mp4: 34.4s -> 34.4s (1080x1920)
+[10:12:00] film 13 done in 168.9s
+[10:12:00] film 14 14-cool-jallabiya-1.mp4: 45.0s -> 45.0s (1080x1920)
+[10:13:59] film 14 done in 118.8s
+[10:13:59] film 15 15-cool-jallabiya-zoo.mp4: 59.3s -> 45.0s (1080x1920)
+[10:16:01] film 15 done in 121.7s
+[10:16:01] film 16 16-coderina-day-1.mp4: 126.1s -> 45.0s (1920x1080)
+[10:17:54] film 16 done in 112.1s
+[10:17:54] film 17 17-coderina-day-2.mp4: 175.7s -> 45.0s (1920x1080)
+[10:19:56] film 17 done in 121.1s
+[10:19:56] film 18 18-coderina-couch-day-1.mp4: 133.9s -> 45.0s (1920x1080)
+[10:21:39] film 18 done in 103.1s
+[10:21:39] film 19 19-coderina-couch-day-2.mp4: 264.7s -> 45.0s (1920x1080)
+[10:23:15] film 19 done in 95.2s
+[10:23:15] film 20 20-community-the-bucket-list.mp4: 225.7s -> 45.0s (1920x1080)
+[10:24:42] film 20 done in 86.7s
+[10:24:42] film 21 21-ipi-youth-leadership-summit.mp4: 142.4s -> 45.0s (1920x1080)
+[10:25:47] film 21 done in 65.3s
+[10:25:47] film 22 22-mc-anthony-tedx-talk.mp4: 219.2s -> 45.0s (1080x1920)
+[10:27:18] film 22 done in 90.1s
+[10:27:18] film 23 23-relationships-first-guest.mp4: 21.8s -> 21.8s (1920x1080)
+[10:27:49] film 23 done in 29.9s
+[10:27:49] film 24 24-relationships-second-guest-trailer.mp4: 38.4s -> 38.4s (1920x1080)
+[10:29:00] film 24 done in 71.3s
+[10:29:00] hero: 12 shots, 47.7s -> encode
+[10:30:53] hero done in 112.1s
+[10:30:53] bts camera-rig: bts_vid_1.mov
+[10:31:54] bts camera-rig done in 59.0s
+[10:31:54] bts park-rehearsal: bts_2.mov
+[10:32:13] bts park-rehearsal done in 18.4s
+[10:32:13] bts couple-shoot: bts_vid_2.mov
+[10:32:46] bts couple-shoot done in 32.6s
+[10:32:46] bts henna-night: bts_vid_3.mp4
+[10:33:27] bts henna-night done in 40.4s
+[10:33:27] bts wide-setup: bts_vid_4.mov
+[10:33:59] bts wide-setup done in 30.7s
+[10:33:59] bts event-crew: bts_vid_5.mov
+[10:34:15] bts event-crew done in 14.2s
+[10:34:15] bts studio-prep: bts_vid_6.mov
+[10:34:24] bts studio-prep done in 8.4s
+[10:34:24] bts golden-hour: bts_vid_7.mov
+[10:34:59] bts golden-hour done in 33.6s
+[10:34:59] wrote /home/ademola/alpha_movies/site/src/data/portfolio.ts: 24 films, 8 bts clips
+[10:34:59] done: all

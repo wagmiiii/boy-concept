@@ -1,0 +1,31 @@
+[10:35:28] skip 01-at-love-story.mp4 (exists)
+[10:35:28] skip 02-arewa-film-festival-day-1.mp4 (exists)
+[10:35:28] skip 03-kano-after-dark.mp4 (exists)
+[10:35:28] skip 04-hfm-annual-programme.mp4 (exists)
+[10:35:28] skip 05-wema-bank-commissioning.mp4 (exists)
+[10:35:28] skip 06-matrix-scent-ad.mp4 (exists)
+[10:35:28] skip 07-nike-talking-head.mp4 (exists)
+[10:35:28] skip 08-jamie-paje.mp4 (exists)
+[10:35:28] skip 09-nimeche-arrival.mp4 (exists)
+[10:35:28] skip 10-dmy-sweatshirt-nana.mp4 (exists)
+[10:35:28] skip 11-dmy-sweatshirt-transition.mp4 (exists)
+[10:35:28] skip 12-dmy-sweatshirt-adeleke.mp4 (exists)
+[10:35:28] skip 13-shafy-job-3.mp4 (exists)
+[10:35:28] skip 14-cool-jallabiya-1.mp4 (exists)
+[10:35:28] skip 15-cool-jallabiya-zoo.mp4 (exists)
+[10:35:28] skip 16-coderina-day-1.mp4 (exists)
+[10:35:28] skip 17-coderina-day-2.mp4 (exists)
+[10:35:28] skip 18-coderina-couch-day-1.mp4 (exists)
+[10:35:28] skip 19-coderina-couch-day-2.mp4 (exists)
+[10:35:28] skip 20-community-the-bucket-list.mp4 (exists)
+[10:35:28] skip 21-ipi-youth-leadership-summit.mp4 (exists)
+[10:35:28] skip 22-mc-anthony-tedx-talk.mp4 (exists)
+[10:35:28] skip 23-relationships-first-guest.mp4 (exists)
+[10:35:28] skip 24-relationships-second-guest-trailer.mp4 (exists)
+[10:35:28] film 25 25-adustech-5th-convocation.mp4: 185.9s -> 45.0s (1920x1080)
+[10:36:54] film 25 done in 85.0s
+[10:36:54] film 26 26-stories-of-rebirth-saki-cloth.mp4: 134.2s -> 45.0s (1920x1080)
+[10:39:15] film 26 done in 140.5s
+[10:39:15] done: films
+[10:39:15] wrote /home/ademola/alpha_movies/site/src/data/portfolio.ts: 26 films, 7 bts clips
+[10:39:15] done: data

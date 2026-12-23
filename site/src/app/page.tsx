@@ -1,5 +1,6 @@
 import Image from "next/image";
-import BehindTheScenes from "@/components/BehindTheScenes";
+import BtsStrip from "@/components/BtsStrip";
+import ClientsMarquee from "@/components/ClientsMarquee";
 import FilmGrid from "@/components/FilmGrid";
 import Hero from "@/components/Hero";
 import HowWeWork from "@/components/HowWeWork";
@@ -59,50 +60,103 @@ export default function Home() {
               </div>
               <p
                 data-split="soft"
-                className="mt-6 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-accent"
+                className="mt-6 inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-accent md:text-[11px] md:tracking-[0.18em]"
               >
                 <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" />
                 {site.availability}
               </p>
-              <dl
-                data-stagger
-                className="mt-9 grid max-w-xl grid-cols-2 gap-6 border-t border-line pt-6 text-sm sm:grid-cols-3"
+            </div>
+          </div>
+
+          {/* Career highlights from the CV. */}
+          <dl
+            data-stagger
+            className="mx-auto mt-10 grid max-w-[1500px] grid-cols-3 gap-px border-y border-line bg-line px-5 md:mt-16 md:px-10"
+          >
+            {site.highlights.map((h) => (
+              <div
+                key={h.label}
+                className="flex flex-col gap-1.5 bg-bg px-2 py-4 sm:flex-row sm:items-baseline sm:gap-4 md:px-6 md:py-8"
               >
-                <div>
-                  <dt className="eyebrow">Based in</dt>
-                  <dd className="mt-2">{site.location}</dd>
-                </div>
-                <div>
-                  <dt className="eyebrow">Studio</dt>
-                  <dd className="mt-2">{site.company}</dd>
-                </div>
-                <div>
-                  <dt className="eyebrow">Craft</dt>
-                  <dd className="mt-2">Cinematography, Direction</dd>
-                </div>
-              </dl>
-              <div className="mt-7 max-w-xl">
-                <p data-split="soft" className="eyebrow">
-                  Services
-                </p>
-                <ul data-stagger className="mt-3 flex flex-wrap gap-2">
-                  {site.services.map((s) => (
-                    <li
-                      key={s}
-                      className="border border-line px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-white/75"
-                    >
-                      {s}
-                    </li>
-                  ))}
-                </ul>
+                <dt className="sr-only">{h.label}</dt>
+                <dd className="serif-accent text-3xl leading-none text-accent sm:text-5xl md:text-6xl">
+                  {h.value}
+                </dd>
+                <dd className="max-w-[12rem] text-[9px] uppercase leading-snug tracking-[0.14em] text-white/70 sm:text-xs md:text-[13px]">
+                  {h.label}
+                </dd>
               </div>
+            ))}
+          </dl>
+
+          <div className="mx-auto mt-10 grid max-w-[1500px] gap-10 px-5 md:mt-14 md:grid-cols-12 md:gap-12 md:px-10">
+            <div className="md:col-span-7">
+              <p data-split="soft" className="eyebrow">
+                Experience
+              </p>
+              <div className="mt-4 border-t border-line">
+                {site.experience.map((e) => (
+                  <div key={e.org} className="grid gap-1 border-b border-line py-5 sm:grid-cols-12 sm:gap-6">
+                    <div className="sm:col-span-5">
+                      <h3 className="text-base font-bold uppercase tracking-tight">{e.org}</h3>
+                      <p className="mt-1 text-[11px] uppercase tracking-[0.16em] text-accent">
+                        {e.period}
+                      </p>
+                      <p className="mt-1 text-xs text-muted">{e.role}</p>
+                    </div>
+                    <p className="text-sm leading-relaxed text-white/70 sm:col-span-7">{e.note}</p>
+                  </div>
+                ))}
+              </div>
+              <p data-split="soft" className="mt-5 text-sm leading-relaxed text-white/70">
+                <span className="eyebrow mr-2">Education</span>
+                {site.education}
+              </p>
+            </div>
+            <div className="md:col-span-5">
+              <p data-split="soft" className="eyebrow">
+                Services
+              </p>
+              <ul data-stagger className="mt-3 flex flex-wrap gap-2">
+                {site.services.map((s) => (
+                  <li
+                    key={s}
+                    className="border border-line px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-white/75"
+                  >
+                    {s}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-6 grid gap-5 border-t border-line pt-5 sm:grid-cols-2">
+                <div>
+                  <p className="eyebrow">Software</p>
+                  <p className="mt-2 text-sm leading-relaxed text-white/70">
+                    {site.software.join(" · ")}
+                  </p>
+                </div>
+                <div>
+                  <p className="eyebrow">Equipment</p>
+                  <p className="mt-2 text-sm leading-relaxed text-white/70">
+                    {site.equipment.join(" · ")}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-10 md:mt-12">
+            <p data-split="soft" className="eyebrow mx-auto max-w-[1500px] border-t border-line px-5 pt-6 md:px-10">
+              Selected clients
+            </p>
+            <div data-reveal className="mt-6">
+              <ClientsMarquee />
             </div>
           </div>
         </section>
 
         <WorkWall />
         <FilmGrid />
-        <BehindTheScenes />
+        <BtsStrip />
         <HowWeWork />
 
         <section id="contact" className="relative border-t border-line py-20 md:py-28">
@@ -121,14 +175,7 @@ export default function Home() {
 
             <div className="mt-12 grid gap-10 border-t border-line pt-8 md:grid-cols-12">
               <div className="md:col-span-5">
-                <p
-                  data-split="soft"
-                  className="max-w-sm text-[15px] leading-relaxed text-white/70"
-                >
-                  For commercials, documentaries, weddings and film work, send a note with the project,
-                  the place and the dates.
-                </p>
-                <div data-reveal className="mt-7 flex flex-wrap items-center gap-3">
+                <div data-reveal className="flex flex-wrap items-center gap-3 md:mt-2">
                   <a
                     href={waHref}
                     target="_blank"
@@ -146,14 +193,11 @@ export default function Home() {
                     Alpha Movies
                   </a>
                 </div>
-                <p data-split="soft" className="mt-5 text-[13px] leading-relaxed text-white/55">
-                  For bookings, visit Alpha Movies.
-                </p>
               </div>
               <dl data-stagger className="grid gap-6 sm:grid-cols-3 md:col-span-7">
                 <div className="border-t border-line pt-4">
                   <dt className="eyebrow">Email</dt>
-                  <dd className="mt-2 text-lg">
+                  <dd className="mt-2 break-all text-base sm:text-lg">
                     {site.email.includes("@") ? (
                       <a
                         href={`mailto:${site.email}`}
@@ -208,7 +252,7 @@ export default function Home() {
           className="mx-auto flex max-w-[1500px] flex-col gap-2 px-5 py-6 text-[11px] uppercase tracking-[0.16em] text-muted sm:flex-row sm:items-center sm:justify-between md:px-10"
         >
           <span>© 2026 Boy Concept · {site.fullName}</span>
-          <span>Kano, Nigeria · Alpha Movies Ltd.</span>
+          <span>Nigeria · Alpha Movies Ltd.</span>
         </div>
       </footer>
     </>

@@ -65,12 +65,7 @@ export default function Hero() {
         data-hero-content
         className="relative z-10 mx-auto w-full max-w-[1500px] px-5 pb-10 pt-32 md:px-10 md:pb-14"
       >
-        <div className="flex items-start justify-between gap-6">
-          <p data-split="soft" className="eyebrow max-w-[10rem] leading-relaxed sm:max-w-[16rem]">
-            Cinematographer &amp; Director
-            <br />
-            {site.location}
-          </p>
+        <div className="flex justify-end">
           <button
             data-hero-fade
             type="button"
@@ -102,11 +97,7 @@ export default function Hero() {
           </span>
         </h1>
 
-        <div className="mt-8 flex flex-col gap-6 border-t border-line pt-6 md:flex-row md:items-end md:justify-between">
-          <p data-split="soft" className="max-w-md text-[15px] leading-relaxed text-white/75">
-            Films, commercials and events, shot in Kano and across Nigeria. Selected work by{" "}
-            {site.fullName}.
-          </p>
+        <div className="mt-8 flex flex-col border-t border-line pt-6">
           <div data-hero-fade className="flex flex-wrap items-center gap-3">
             <a
               href="#films"
