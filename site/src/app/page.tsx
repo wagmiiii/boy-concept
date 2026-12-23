@@ -7,6 +7,7 @@ import HowWeWork from "@/components/HowWeWork";
 import Loader from "@/components/Loader";
 import Nav from "@/components/Nav";
 import ScrollFX from "@/components/ScrollFX";
+import ServicesMarquee from "@/components/ServicesMarquee";
 import WorkWall from "@/components/WorkWall";
 import { site } from "@/data/site";
 
@@ -114,20 +115,7 @@ export default function Home() {
               </p>
             </div>
             <div className="md:col-span-5">
-              <p data-split="soft" className="eyebrow">
-                Services
-              </p>
-              <ul data-stagger className="mt-3 flex flex-wrap gap-2">
-                {site.services.map((s) => (
-                  <li
-                    key={s}
-                    className="border border-line px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-white/75"
-                  >
-                    {s}
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-6 grid gap-5 border-t border-line pt-5 sm:grid-cols-2">
+              <div className="grid gap-5 border-t border-line pt-5 sm:grid-cols-2">
                 <div>
                   <p className="eyebrow">Software</p>
                   <p className="mt-2 text-sm leading-relaxed text-white/70">
@@ -146,6 +134,15 @@ export default function Home() {
 
           <div className="mt-10 md:mt-12">
             <p data-split="soft" className="eyebrow mx-auto max-w-[1500px] border-t border-line px-5 pt-6 md:px-10">
+              Services
+            </p>
+            <div data-reveal className="mt-6">
+              <ServicesMarquee />
+            </div>
+          </div>
+
+          <div className="mt-10 md:mt-12">
+            <p data-split="soft" className="eyebrow mx-auto max-w-[1500px] px-5 md:px-10">
               Selected clients
             </p>
             <div data-reveal className="mt-6">
