@@ -49,46 +49,38 @@ export default function Home() {
                 <br />
                 Odeyale
               </h2>
-              <div className="mt-7 max-w-xl space-y-4 text-[15px] leading-relaxed text-white/75">
-                <p data-split="soft" className="text-lg leading-relaxed text-white md:text-xl">
-                  {site.bio[0]}
-                </p>
-                {site.bio.slice(1).map((p) => (
-                  <p key={p} data-split="soft">
-                    {p}
-                  </p>
-                ))}
-              </div>
-              <p
-                data-split="soft"
-                className="mt-6 inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-accent md:text-[11px] md:tracking-[0.18em]"
-              >
-                <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" />
-                {site.availability}
+              <p data-split="soft" className="mt-7 max-w-xl text-lg leading-relaxed text-white md:text-xl">
+                {site.bio[0]}
               </p>
+
+              {/* Career highlights from the CV. */}
+              <dl
+                data-stagger
+                className="mt-8 grid max-w-lg grid-cols-3 gap-6 border-t border-line pt-6"
+              >
+                {site.highlights.map((h) => (
+                  <div key={h.label} className="flex flex-col gap-2">
+                    <dt className="sr-only">{h.label}</dt>
+                    <dd className="serif-accent text-3xl leading-none text-accent sm:text-4xl md:text-5xl">
+                      {h.value}
+                    </dd>
+                    <dd className="text-[10px] uppercase leading-snug tracking-[0.14em] text-white/70 md:text-[11px]">
+                      {h.label}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </div>
 
-          {/* Career highlights from the CV. */}
-          <dl
-            data-stagger
-            className="mx-auto mt-10 grid max-w-[1500px] grid-cols-3 gap-px border-y border-line bg-line px-5 md:mt-16 md:px-10"
-          >
-            {site.highlights.map((h) => (
-              <div
-                key={h.label}
-                className="flex flex-col gap-1.5 bg-bg px-2 py-4 sm:flex-row sm:items-baseline sm:gap-4 md:px-6 md:py-8"
-              >
-                <dt className="sr-only">{h.label}</dt>
-                <dd className="serif-accent text-3xl leading-none text-accent sm:text-5xl md:text-6xl">
-                  {h.value}
-                </dd>
-                <dd className="max-w-[12rem] text-[9px] uppercase leading-snug tracking-[0.14em] text-white/70 sm:text-xs md:text-[13px]">
-                  {h.label}
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <div className="mt-10 md:mt-12">
+            <p data-split="soft" className="eyebrow mx-auto max-w-[1500px] border-t border-line px-5 pt-6 md:px-10">
+              Services
+            </p>
+            <div data-reveal className="mt-6">
+              <ServicesMarquee />
+            </div>
+          </div>
 
           <div className="mx-auto mt-10 grid max-w-[1500px] gap-10 px-5 md:mt-14 md:grid-cols-12 md:gap-12 md:px-10">
             <div className="md:col-span-7">
@@ -134,15 +126,6 @@ export default function Home() {
 
           <div className="mt-10 md:mt-12">
             <p data-split="soft" className="eyebrow mx-auto max-w-[1500px] border-t border-line px-5 pt-6 md:px-10">
-              Services
-            </p>
-            <div data-reveal className="mt-6">
-              <ServicesMarquee />
-            </div>
-          </div>
-
-          <div className="mt-10 md:mt-12">
-            <p data-split="soft" className="eyebrow mx-auto max-w-[1500px] px-5 md:px-10">
               Selected clients
             </p>
             <div data-reveal className="mt-6">
