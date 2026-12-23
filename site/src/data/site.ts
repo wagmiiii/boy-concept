@@ -36,8 +36,8 @@ export const site = {
     { handle: "alpha.movies_", note: "Alpha Movies Ltd." },
     { handle: "alpha_movies_ltd", note: "Alpha Movies Ltd." },
   ],
-  // Website URL for Alpha Movies is not confirmed. The booking button opens WhatsApp for now.
-  alphaMoviesUrl: "https://wa.me/2347018109718",
+  // Alpha Movies button in the contact section opens the Alpha Movies Instagram.
+  alphaMoviesUrl: "https://www.instagram.com/alpha.movies_/",
   availability: "Available for freelance · Open to travel",
   services: [
     "Brand films & commercials",

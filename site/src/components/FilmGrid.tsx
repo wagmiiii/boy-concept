@@ -7,9 +7,9 @@ import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { films, categoryLabels, categoryOrder, type Category, type Film } from "@/data/portfolio";
 
-// Mobile shows 3 films by default. Desktop shows 5 to fill the first rows.
+// Mobile shows 3 films by default. Desktop shows 6 to fill the first two rows.
 const MOBILE_INITIAL = 3;
-const DESKTOP_INITIAL = 5;
+const DESKTOP_INITIAL = 6;
 const DESKTOP_QUERY = "(min-width: 768px)";
 
 function formatDuration(s: number) {
