@@ -114,3 +114,12 @@
 [11:17:10] hero: 8 shots, 32.5s -> encode
 [11:18:23] hero done in 72.2s
 [11:18:23] done: hero
+[13:47:44] hero: 11 shots, 66.7s -> encode
+[13:50:02] hero done in 136.8s
+[13:50:02] done: hero
+[14:02:09] hero: 11 shots, 66.7s -> encode
+[14:04:32] hero done in 142.6s
+[14:04:32] done: hero
+[14:05:03] hero: 8 shots, 53.4s -> encode
+[14:08:28] hero done in 205.1s
+[14:08:28] done: hero

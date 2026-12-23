@@ -39,11 +39,16 @@ Long clips cut to 45 s with a 0.6 s fade. Year = file date year unless the CV gi
 Role: CV gives "DOP & Editor" for Wema Bank; other titles use the CV role "Creative Director, DOP & Editor".
 
 ## Hero reel -> site/public/media/hero/reel.mp4 + poster.jpg
-Drone shots only, landscape only (old raw_footage). 8 shots, 0.25 s crossfades -> 32.5 s, 1920x1080, 30 fps,
-loudnorm -15 LUFS, sound kept. No Kano night clip.
-Sources: DJI_0412 (daytime city aerial, 1.4-5.4 s), flying guy (2688x1512: 10.0-12.9, 18.0-23.2, 26.2-29.2,
-32.4-36.3, 38.0-42.6, 44.0-49.6), gyb drone boy (top-down crowd, 0.2-5.2 s).
+Drone shots (old raw_footage) plus the first 10 s of four showreel films. 8 shots, 0.25 s crossfades -> 53.4 s,
+1920x1080, 30 fps, loudnorm -15 LUFS, sound kept. No Kano night clip. No gyb drone boy clip.
+Sources: DJI_0412 (daytime city aerial, 1.4-5.4 s), flying guy (2688x1512: 10.0-12.9, 18.0-23.2, 26.2-29.2),
+then Matrix scent Ads, Coderina Day 1 (COderina Day 1.mp4),
+wema bank commissioning and hmf adjusted (HFM Annual Programme) each 0.0-10.0 s.
+Removed: the gyb drone boy shot (0.2-5.2 s) and the three flying guy shots with the blue-roof building
+(32.4-36.3, 38.0-42.6, 44.0-49.6 s).
 Source transitions in "flying guy" (~13.2-14.3, 14.5-15.5, 36.5-37.3, 50.5-51.5) were left out.
+Duplicate check: sampled 68 frames across all 11 shots (1 per second). No two shots share a near-identical
+frame (smallest dHash distance 73/256). gyb drone boy frames do not match any reel frame.
 
 ## Selected work wall stills -> site/public/media/work/wall-<id>.jpg
 7 full-size stills (1920x1200, JPEG q2) cut from the source videos, not the film posters:
